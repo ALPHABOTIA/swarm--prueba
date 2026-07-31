@@ -1,0 +1,7 @@
+import sys
+
+def saludo():
+    print("Hola desde el agente")
+
+if __name__ == '__main__':
+    saludo()
